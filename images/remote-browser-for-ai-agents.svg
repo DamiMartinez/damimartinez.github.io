@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="386" viewBox="0 0 800 386" role="img" aria-labelledby="title desc">
+  <title id="title">The remote browser setup</title>
+  <desc id="desc">An AI agent and its Playwright MCP server run on a laptop or cloud VM. They reach a logged-in Chromium browser on an always-on home machine through a private SSH tunnel over Tailscale.</desc>
+  <defs>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1.3" fill="#d5cbdf"/>
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="786" height="372" fill="#231d30"/>
+  <rect x="2" y="2" width="786" height="372" fill="#f2edf7" stroke="#231d30" stroke-width="4"/>
+  <path d="M4 94h782v278H4z" fill="url(#dots)"/>
+  <path d="M4 93h782" stroke="#231d30" stroke-width="4"/>
+  <g fill="#231d30" font-family="Arial, sans-serif" font-weight="800">
+    <text x="33" y="61" font-size="35" letter-spacing="-1">The remote browser setup</text>
+
+    <rect x="39" y="138" width="232" height="194"/>
+    <rect x="32" y="131" width="232" height="194" fill="#fffaff" stroke="#231d30" stroke-width="4"/>
+    <path d="M34 133h228v39H34z" fill="#e6d9fc"/>
+    <path d="M32 173h232" stroke="#231d30" stroke-width="4"/>
+    <text x="148" y="160" text-anchor="middle" font-size="23">ANYWHERE</text>
+    <rect x="116" y="190" width="64" height="45" fill="#231d30"/>
+    <path d="m127 204 8 8-8 8m16 0h19" fill="none" stroke="#fffaff" stroke-width="3.5" stroke-linecap="square"/>
+    <text x="148" y="270" text-anchor="middle" font-size="28">AI agent</text>
+    <text x="148" y="302" text-anchor="middle" font-size="21" font-family="monospace" font-weight="500">Playwright MCP</text>
+
+    <rect x="533" y="138" width="232" height="194"/>
+    <rect x="526" y="131" width="232" height="194" fill="#fffaff" stroke="#231d30" stroke-width="4"/>
+    <path d="M528 133h228v39H528z" fill="#f1bad7"/>
+    <path d="M526 173h232" stroke="#231d30" stroke-width="4"/>
+    <text x="642" y="160" text-anchor="middle" font-size="23">AT HOME</text>
+    <rect x="608" y="190" width="68" height="45" fill="#fffaff" stroke="#231d30" stroke-width="3.5"/>
+    <path d="M608 202h68" stroke="#231d30" stroke-width="3"/>
+    <circle cx="615" cy="196" r="1.6"/>
+    <circle cx="621" cy="196" r="1.6"/>
+    <path d="m634 219 5 5 10-12" fill="none" stroke="#a51b60" stroke-width="4"/>
+    <text x="642" y="270" text-anchor="middle" font-size="28">Chromium</text>
+    <text x="642" y="302" text-anchor="middle" font-size="21" font-family="monospace" font-weight="500">Logged in</text>
+  </g>
+  <path d="M274 213h237m-14-12 14 12-14 12" fill="none" stroke="#a51b60" stroke-width="5"/>
+  <rect x="371" y="192" width="48" height="42" fill="#f1bad7" stroke="#231d30" stroke-width="3"/>
+  <path d="M388 212v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#231d30" stroke-width="3"/>
+  <rect x="385" y="212" width="20" height="13" fill="#231d30"/>
+  <g fill="#231d30" text-anchor="middle">
+    <text x="395" y="270" font-family="Arial, sans-serif" font-size="25" font-weight="800">SSH tunnel</text>
+    <text x="395" y="302" font-family="monospace" font-size="21">over Tailscale</text>
+  </g>
+</svg>
