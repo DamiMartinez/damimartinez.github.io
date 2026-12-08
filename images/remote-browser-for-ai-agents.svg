@@ -6,12 +6,13 @@
       <circle cx="4" cy="4" r="1.3" fill="#d5cbdf"/>
     </pattern>
   </defs>
-  <rect x="10" y="10" width="786" height="372" fill="#231d30"/>
-  <rect x="2" y="2" width="786" height="372" fill="#f2edf7" stroke="#231d30" stroke-width="4"/>
-  <path d="M4 94h782v278H4z" fill="url(#dots)"/>
-  <path d="M4 93h782" stroke="#231d30" stroke-width="4"/>
+  <rect width="800" height="386" fill="#f2edf7"/>
+  <rect width="800" height="386" fill="url(#dots)"/>
   <g fill="#231d30" font-family="Arial, sans-serif" font-weight="800">
-    <text x="33" y="61" font-size="35" letter-spacing="-1">The remote browser setup</text>
+    <rect x="37" y="27" width="405" height="46"/>
+    <rect x="32" y="22" width="405" height="46" fill="#f1bad7" stroke="#231d30" stroke-width="3"/>
+    <circle cx="54" cy="45" r="5" fill="#a51b60"/>
+    <text x="72" y="53" font-family="monospace" font-size="23">The remote browser setup</text>
 
     <rect x="39" y="138" width="232" height="194"/>
     <rect x="32" y="131" width="232" height="194" fill="#fffaff" stroke="#231d30" stroke-width="4"/>
