@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Build a Logged-In Browser Your AI Agents Can Use from Anywhere"
-categories: [AI, Coding Agents, MCP, Productivity]
+categories: [AI, Coding Agents, MCP, Productivity, Raspberry Pi]
 ---
 
 When I ask a coding agent to summarize my LinkedIn notifications or pull my latest stats, the hard part isn't getting it to click around. It's getting it past the login screen without handing it my password or interrupting what I'm doing on my laptop.
