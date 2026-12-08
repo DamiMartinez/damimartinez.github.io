@@ -8,8 +8,10 @@ name: damian_site
 # Name of the author
 author: Damian Martinez Carmona
 
-# Short bio or description (displayed in the header)
-description: Personal repository of tech stuff and AI.
+# Search and social metadata
+title: Damian Martinez Carmona
+tagline: AI Agent Workflows & Data Engineering
+description: Practical guides and firsthand notes on AI coding agents, terminal workflows, and data engineering.
 
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
 avatar: 
