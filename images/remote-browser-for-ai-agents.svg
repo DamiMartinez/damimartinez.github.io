@@ -7,10 +7,12 @@
     </pattern>
   </defs>
   <rect width="800" height="386" fill="#f2edf7"/>
-  <rect y="94" width="800" height="292" fill="url(#dots)"/>
-  <path d="M0 93h800" stroke="#231d30" stroke-width="4"/>
+  <rect width="800" height="386" fill="url(#dots)"/>
   <g fill="#231d30" font-family="Arial, sans-serif" font-weight="800">
-    <text x="33" y="61" font-size="35" letter-spacing="-1">The remote browser setup</text>
+    <rect x="37" y="27" width="405" height="46"/>
+    <rect x="32" y="22" width="405" height="46" fill="#f1bad7" stroke="#231d30" stroke-width="3"/>
+    <circle cx="54" cy="45" r="5" fill="#a51b60"/>
+    <text x="72" y="53" font-family="monospace" font-size="23">The remote browser setup</text>
 
     <rect x="39" y="138" width="232" height="194"/>
     <rect x="32" y="131" width="232" height="194" fill="#fffaff" stroke="#231d30" stroke-width="4"/>
