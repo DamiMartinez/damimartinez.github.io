@@ -1,5 +1,13 @@
 [
   {
+    "title": "Troy",
+    "year": 2004,
+    "rating": 3.0,
+    "watched_date": "2026-12-12",
+    "poster": "https://a.ltrbxd.com/resized/sm/upload/s4/d9/77/ed/edMlij7nw2NMla32xskDnzMCFBM-0-600-0-900-crop.jpg?v=e7b13d27e0",
+    "link": "https://letterboxd.com/damiavr/film/troy/"
+  },
+  {
     "title": "Blade Runner 2049",
     "year": 2017,
     "rating": 4.0,
@@ -390,13 +398,5 @@
     "watched_date": "2025-11-14",
     "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/8/4/2/8/478428-the-brutalist-0-600-0-900-crop.jpg?v=2f8cae2ea5",
     "link": "https://letterboxd.com/damiavr/film/the-brutalist/"
-  },
-  {
-    "title": "28 Years Later",
-    "year": 2025,
-    "rating": 3.0,
-    "watched_date": "2025-10-31",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/9/9/2/7/8/6/992786-28-years-later-0-600-0-900-crop.jpg?v=014e09c066",
-    "link": "https://letterboxd.com/damiavr/film/28-years-later/"
   }
 ]
