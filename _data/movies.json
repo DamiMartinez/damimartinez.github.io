@@ -1,5 +1,21 @@
 [
   {
+    "title": "Eastern Promises",
+    "year": 2007,
+    "rating": 3.5,
+    "watched_date": "2026-12-20",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/3/9/0/50390-eastern-promises-0-600-0-900-crop.jpg?v=00d11f65c9",
+    "link": "https://letterboxd.com/damiavr/film/eastern-promises/"
+  },
+  {
+    "title": "Green Book",
+    "year": 2018,
+    "rating": 4.0,
+    "watched_date": "2026-12-20",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/0/7/0/3/420703-green-book-0-600-0-900-crop.jpg?v=9919fcce4c",
+    "link": "https://letterboxd.com/damiavr/film/green-book/"
+  },
+  {
     "title": "Troy",
     "year": 2004,
     "rating": 3.0,
@@ -62,21 +78,5 @@
     "watched_date": "2026-11-01",
     "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/0/9/0/0/1/1209001-tony-2026-0-600-0-900-crop.jpg?v=63ce7b9234",
     "link": "https://letterboxd.com/damiavr/film/tony-2026/"
-  },
-  {
-    "title": "The Drama",
-    "year": 2026,
-    "rating": 4.0,
-    "watched_date": "2026-10-04",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/0/5/4/9/4/1205494-the-drama-0-600-0-900-crop.jpg?v=2320acafd5",
-    "link": "https://letterboxd.com/damiavr/film/the-drama/"
-  },
-  {
-    "title": "Kneecap",
-    "year": 2024,
-    "rating": 3.5,
-    "watched_date": "2026-10-03",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/6/6/9/1/9/1066919-kneecap-0-600-0-900-crop.jpg?v=7df27a9a20",
-    "link": "https://letterboxd.com/damiavr/film/kneecap/"
   }
 ]
