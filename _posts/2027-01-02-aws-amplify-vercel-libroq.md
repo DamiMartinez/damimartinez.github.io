@@ -88,7 +88,7 @@ A search page stays fresh for a week. An empty result gets just one day. I don't
 
 ## Giving the server access to the cache
 
-There's a small permissions problem here. Anyone can search for a book without signing in. I still don't want someone with a browser to be able to rewrite the catalog for everyone else.
+I wanted anyone to be able to search for books without signing in. The challenge was keeping the search public while making sure only the LibroQ server could read from and write to the shared cache. Otherwise, someone could bypass the application and manipulate the search results for everyone else.
 
 The Next.js server calls a Postgres function called `libroq_catalog` through Amplify's Data API. The function handles three operations, `lookup`, `detail` and `save`. It checks a server-side secret against a stored hash and, if it matches, sets a flag for the duration of that transaction.
 
