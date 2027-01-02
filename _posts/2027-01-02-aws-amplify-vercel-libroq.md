@@ -110,4 +110,6 @@ Yes. Vercel is still a very easy choice for a Next.js app, especially if all I n
 
 The one limit I'd keep an eye on is what happens when you use up a monthly allowance. On Basic, [the affected resource pauses until the next month](https://aws.amazon.com/amplify/pricing/). I'm comfortable with that for a Christmas project.
 
-I went into the holidays wondering whether I'd miss Vercel. By the end I was thinking about how long an empty book search should stay in Postgres. That's a pretty good sign.
+If you’re looking for an alternative to Vercel, or just curious to try something new, I hope my experience with LibroQ gives you a good sense of what you can do with Amplify’s free plan.
+
+And if you’d like to join [LibroQ](https://libroq.com), DM me on [LinkedIn](https://www.linkedin.com/in/{{ site.footer-links.linkedin }}) or [X](https://x.com/{{ site.footer-links.twitter }}), or [write me an email](mailto:{{ site.footer-links.email }}). I’ll send you an invite!
